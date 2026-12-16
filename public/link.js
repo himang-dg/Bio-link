@@ -35,8 +35,8 @@ const links = [
   { type: 'github', label: 'GitHub', url: 'https://github.com/himang-dg' },
   { type: 'tiktok', label: 'TikTok', url: 'https://tiktok.com/@himang_dg' },
   { type: 'linkedin', label: 'LinkedIn', url: 'https://s.id/linkedin-himang' },
-  { type: 'roblox', label: 'Roblox', url: 'https://www.roblox.com/users/8126549080' },
-  { type: 'discord', label: 'Discord', url: 'https://discord.com/invite/8zbDJN7ehR' },
+//  { type: 'roblox', label: 'Roblox', url: 'https://www.roblox.com/users/8126549080' },
+//  { type: 'discord', label: 'Discord', url: 'https://discord.com/invite/8zbDJN7ehR' },
   { type: 'paypal', label: 'PayPal', url: 'https://paypal.me/DogGhozt' },
   { type: 'facebook', label: 'Facebook', url: 'https://www.facebook.com/himangbd181021/' },
   // ---- Tambah link baru di bawah sini! ----
