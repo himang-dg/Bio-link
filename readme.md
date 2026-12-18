@@ -1,4 +1,21 @@
 # 🔗 Bio Link v2 — Holo Creator Card
+<div align="center">
+<h3>Support Me</h3>
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://paypal.me/DogGhozt" target="_blank" rel="noopener noreferrer">
+        <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/paypal/default.svg" width="52" height="40" alt="PayPal" />
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://tako.id/himang" target="_blank" rel="noopener noreferrer">
+        <img src="https://img.icons8.com/?size=100&id=13013&format=png&color=000000" width="52" height="40" alt="Tako" />
+      </a>
+    </td>
+  </tr>
+</table>
+</div>
 
 Versi baru bio link Himang. Profil kamu tampil sebagai **kartu kreator holografis** yang bisa dimiringkan (geser jari / mouse di atas kartu), dan semua link disusun agar gampang ditekan jempol di HP apa pun.
 
@@ -88,3 +105,12 @@ Sama seperti sebelumnya: upload seluruh folder ke Netlify / GitHub Pages / Verce
 ## 📄 License
 
 MIT
+<p align="right">
+  <a href="#top">
+    <img src="https://img.icons8.com/?size=100&id=114041&format=png" alt="Back to top" width="70" height="70">
+  </a>
+</p>
+
+<p align="center">
+  Dibuat dengan ❤️ oleh <strong>HIMANG</strong>
+</p>
